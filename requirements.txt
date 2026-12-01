@@ -1,4 +1,4 @@
-selenium==4.52.0
+selenium==4.54.0
 requests==2.34.2
 pymongo==4.19.0
 python-dotenv==1.2.4
