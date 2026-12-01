@@ -70,7 +70,7 @@ jobs:
     # Evidencias del fallo (HTML con la URL secreta redactada; sin captura de pantalla): solo existen si el scraping falló
     - name: Subir evidencias del fallo
       if: always()
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: evidencias-fallo
         path: evidencias/
